@@ -20,6 +20,8 @@ if project_root not in sys.path:
 try:
     from firebase_auth import login_user, register_user, google_sign_in
     from firebase_config import FIREBASE_CONFIG
+import utils.transport
+import utils.session
     FIREBASE_ENABLED = True
     FIREBASE_CONFIGURED = True
 except ImportError as e:
